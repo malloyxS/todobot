@@ -1,0 +1,46 @@
+{
+  "chat_id": 5227181428,
+  "lists": {
+    "залупа": {
+      "list_id": "залупа",
+      "list_name": "залупа",
+      "created_at": "2025-11-01 22:16:29",
+      "tasks": {
+        "1": {
+          "id": 1,
+          "text": "сын хуйни",
+          "created_at": "2025-11-01 22:18:31",
+          "completed": false
+        },
+        "2": {
+          "id": 2,
+          "text": "пизда",
+          "created_at": "2025-11-01 22:19:40",
+          "completed": false
+        }
+      },
+      "next_task_id": 3
+    },
+    "мама твоя": {
+      "list_id": "мама твоя",
+      "list_name": "мама твоя",
+      "created_at": "2025-11-01 22:19:33",
+      "tasks": {
+        "1": {
+          "id": 1,
+          "text": "пиздаааа",
+          "created_at": "2025-11-01 22:22:28",
+          "completed": false
+        },
+        "2": {
+          "id": 2,
+          "text": "2 олений пенис",
+          "created_at": "2025-11-01 23:00:57",
+          "completed": false
+        }
+      },
+      "next_task_id": 3
+    }
+  },
+  "active_list": "мама твоя"
+}
